@@ -1,5 +1,7 @@
 # DoDonPachi Blissful Death for PlayStation Vita
 
+<img width="3072" height="2779" alt="IMG_20261226_000746" src="https://github.com/user-attachments/assets/27e5af40-7a87-4264-a6c2-745efde2efbd" />
+
 An unofficial PlayStation Vita port of iOS **DoDonPachi Blissful Death** (DoDonPachi Dai-Ou-Jou, CAVE, version 1.0.8).
 
 The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen, just like on the iPhone, or with buttons. It adds an options menu, separate records for every difficulty, an optional Unlock All, the arcade board's speed, and support for the Xbox 360 **Stereo** and **Arrange** soundtracks from your own disc.
@@ -7,6 +9,12 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 > This project contains **no game files** and **no Xbox 360 music**. You need your own copy of the iOS game.
 
 ## Features
+
+<p align="center">
+  <img width="255" alt="shot_037" src="https://github.com/user-attachments/assets/3122e5e9-ad4a-4bb1-9db5-b9dbfdf0548e" />
+  <img width="255" alt="shot_038" src="https://github.com/user-attachments/assets/c9a1eaeb-499e-41bc-a2ff-87119ef6918d" />
+  <img width="255" alt="shot_030" src="https://github.com/user-attachments/assets/ae6fed93-8afb-4e83-98a2-dfd6169a7b64" />
+</p>
 
 * **Full game:** the two loops with every stage and boss, up to the True Last Boss and the endings; both ships and the three Element Dolls; the four iOS difficulties (Novice, Normal, Hard and Hell); Practice, Custom, Tutorial, History and Local Score.
 * **Second loop:** as in the iOS game, it can only be reached in **Hard** and **Hell**. When you earn it, the game asks if you want to keep playing.
@@ -21,7 +29,6 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 
   * Assign SHOT / LASER, BOMB / HYPER, FULL-AUTO, AUTO SHOT and SHOT CHANGE to any of × ○ □ △ L R.
   * **MUSIC**, **GAME SPEED** and **UNLOCK ALL** (see below).
-  * **Default Setting** restores the defaults.
 * **Local Score by difficulty**, showing how far each run got (see below).
 * **The game's own slowdown is kept** (the iOS *Wait Control* option), as on the original.
 * **Touch screen always works.** The on-screen touch icons hide while you use the buttons or a controller and come back when you touch the screen.
@@ -47,6 +54,12 @@ The change is immediate, even in the middle of a stage. The game's own BGM volum
 
 ### Local Score
 
+<p align="center">
+  <img width="255" alt="shot_014" src="https://github.com/user-attachments/assets/d7d0e8c5-9e44-40b4-b993-b9debcf9f803" />
+  <img width="255" alt="shot_000" src="https://github.com/user-attachments/assets/07126d3d-917a-4a42-a3ef-965f03205c31" />
+  <img width="255" alt="shot_007" src="https://github.com/user-attachments/assets/d31840dd-12d6-46b9-82f8-741acc17571f" />
+</p>
+
 * Records are kept **separately for every difficulty, ship and Element Doll**: 24 in all (the iOS game keeps only 6 and does not say with which difficulty they were made). They are saved in `ux0:data/daioujou/Documents/records.dat`.
 * In LOCAL SCORE, **L / R** change the difficulty. The title shows which one you are looking at.
 * Each record shows where the run ended: *STAGE 1-1*, *S1-1 BOSS* … *S1-5 BOSS*, *1 ALL* (first loop cleared), *STAGE 2-1* … *S2-5 BOSS1*, *S2-5 BOSS2* (the True Last Boss) and *2 ALL*.
@@ -62,6 +75,12 @@ The change is immediate, even in the middle of a stage. The game's own BGM volum
 * The change takes effect the next time the game starts.
 
 ## Controls
+
+<p align="center">
+  <img width="255" alt="shot_031" src="https://github.com/user-attachments/assets/444265bc-a007-49e9-84ed-d317af54fe75" />
+  <img width="255" alt="shot_035" src="https://github.com/user-attachments/assets/2de8a31f-f22f-4f37-a6e6-3a0acc624745" />
+  <img width="255" alt="shot_036" src="https://github.com/user-attachments/assets/7ad8c9f6-f2e4-4874-bf09-933b9fcaa038" />
+</p>
 
 Default buttons. All of them except START and SELECT can be changed in the options menu.
 
@@ -99,6 +118,8 @@ Default buttons. All of them except START and SELECT can be changed in the optio
 
 ## Requirements
 
+<img width="4096" height="2748" alt="IMG_20261226_000915" src="https://github.com/user-attachments/assets/ec631c9a-cb63-486e-9098-400f98e7d7e2" />
+
 * A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.
 * **kubridge v0.3.1 Hotfix by bythos14** installed (`ur0:tai/kubridge.skprx` listed under `*KERNEL` in `ur0:tai/config.txt`).
 * **libshacccg.suprx** extracted to `ur0:data/` (required by vitaGL).
@@ -108,6 +129,8 @@ Default buttons. All of them except START and SELECT can be changed in the optio
   * The port checks this on first launch and tells you if your copy is encrypted or a different version.
 
 ## Installation
+
+<img width="4004" height="2701" alt="IMG_20261226_001607" src="https://github.com/user-attachments/assets/413f73dd-cb84-4d87-b430-ad7771c63290" />
 
 No PC tools are needed: the port prepares the game files by itself on the first launch.
 
@@ -153,6 +176,14 @@ The bezels are included in the VPK. To use your own artwork, place a PNG with th
 * `bezel_vertical.png`: TATE. 544×960 (portrait). Only the top and bottom 72 px are shown.
 
 ## How the port works
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=081-nPyGA-o">
+    <img width="640" alt="Watch Gameplay Video on YouTube" src="https://github.com/user-attachments/assets/4a43fc55-8c95-4156-8f65-cbb7afeed8ac" />
+  </a>
+  <br>
+  <em>Click the image above to watch 60 FPS gameplay on YouTube</em>
+</p>
 
 DoDonPachi Blissful Death for iOS is an ARMv7 program: the arcade game's own 68000 code, translated to native code by CAVE, inside an Objective-C app that uses OpenGL ES 1.1, OpenAL, AudioUnit and UIKit. The Vita has the same CPU architecture (32-bit ARMv7), so the original machine code runs natively. The port rebuilds the environment around it.
 
